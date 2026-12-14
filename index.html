@@ -27,7 +27,7 @@ dt{font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--mute
 <h1>PALE 环境复审看板</h1>
 <p class="lead">每个 App 的页面截图与原平台截图并排对比，截图取自作者在 PR 中提交的 gui-layout-compare 证据（evidence/layout）。分数是该页面的版式相似度，及格线 0.50。数据口径按 main 上的 env-real-data 规则。更新于 2026-12-14。</p>
 <nav class="toc"><a href="#pr20">#20</a><a href="#pr44">#44</a><a href="#pr215">#215</a><a href="#pr303">#303</a><a href="#pr16">#16</a><a href="#pr7">#7</a><a href="#pr26">#26</a><a href="#pr27">#27</a><a href="#pr144">#144</a><a href="#pr168">#168</a><a href="#pr225">#225</a><a href="#pr226">#226</a><a href="#pr234">#234</a><a href="#pr247">#247</a><a href="#pr255">#255</a><a href="#pr192">#192</a></nav>
-<h2>数据与版式已达标 <small>4 个 · #20、#44 交互待修，#215、#303 交互复核中</small></h2>
+<h2>数据与版式已达标 <small>4 个 · 交互检查均发现问题，待修后再验收</small></h2>
 
   <article class="card" id="pr20">
     <header>
@@ -86,13 +86,13 @@ dt{font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--mute
   <article class="card" id="pr215">
     <header>
       <div class="ttl"><a href="https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/215" target="_blank" rel="noopener">#215</a> Lanternbox</div>
-      <span class="chip ok">可交验收（待交互复核）</span>
+      <span class="chip warn">交互待修</span>
     </header>
     <dl>
       <div><dt>原平台</dt><dd>Netflix</dd></div>
       <div><dt>版式平均</dt><dd class="num">0.92（3 组）</dd></div>
       <div><dt>数据</dt><dd>套餐 3/3、调价 6/6 真实；45 部均为真实影片</dd></div>
-      <div><dt>剩余必须改</dt><dd>—（等交互检查）</dd></div>
+      <div><dt>剩余必须改</dt><dd>交互：删除确认框会显示旧数据并照样删除；手机宽度下标签被截断；错误的筛选地址留着旧结果；“移到某套餐”在不可用时仍显示等</dd></div>
     </dl>
     
       <figure class="pair">
@@ -113,13 +113,13 @@ dt{font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--mute
   <article class="card" id="pr303">
     <header>
       <div class="ttl"><a href="https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/303" target="_blank" rel="noopener">#303</a> TableRound</div>
-      <span class="chip ok">可交验收（待交互复核）</span>
+      <span class="chip warn">交互待修</span>
     </header>
     <dl>
       <div><dt>原平台</dt><dd>start.gg</dd></div>
       <div><dt>版式平均</dt><dd class="num">0.86（8 组）</dd></div>
       <div><dt>数据</dt><dd>公开赛事 964/964 真实</dd></div>
-      <div><dt>剩余必须改</dt><dd>—（等交互检查）</dd></div>
+      <div><dt>剩余必须改</dt><dd>交互：没有手机布局（390 宽下多数页面超出屏幕）；报名可跳过第一步，出现原始 schema 报错；对话框里露出内部 ID；队长能把自己填成搭档等</dd></div>
     </dl>
     
       <figure class="pair">
